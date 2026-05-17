@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Deal Flow | ניהול מכירות במיקור חוץ</title>
+    <meta name="description" content="Deal Flow מספקת שירותי ניהול מכירות, ניהול דילים ואנשי מכירות מקצועיים לחברות שרוצות לסגור יותר עסקאות ולצמוח.">
+    <meta name="keywords" content="ניהול מכירות, מיקור חוץ מכירות, אנשי מכירות, ניהול דילים, אסטרטגיית מכירה">
+    <meta name="theme-color" content="#2563eb">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="mobile-style.css">
+</head>
+<body>
+    <!-- Mobile Navigation -->
+    <nav id="mobile-navbar" class="mobile-navbar">
+        <div class="mobile-nav-container">
+            <a href="#home" class="nav-brand" aria-label="חזרה לבית">
+                <div class="logo">
+                    <svg class="logo-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
+                    </svg>
+                </div>
+                <span class="brand-name">Deal Flow</span>
+            </a>
+            <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="תפריט ניווט">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Sidebar Menu -->
+    <div id="mobile-sidebar-overlay" class="mobile-sidebar-overlay"></div>
+    <div id="mobile-sidebar" class="mobile-sidebar">
+        <div class="sidebar-header">
+            <a href="#home" class="sidebar-brand" aria-label="חזרה לבית">
+                <div class="logo">
+                    <svg class="logo-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
+                    </svg>
+                </div>
+                <span class="brand-name">Deal Flow</span>
+            </a>
+            <button id="sidebar-close-btn" class="sidebar-close-btn" aria-label="סגור תפריט">
+                <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="#home" class="sidebar-link">
+                <svg class="link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+                </svg>
+                <span>בית</span>
+            </a>
+            <a href="#problem" class="sidebar-link">
+                <svg class="link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+                </svg>
+                <span>הבעיה</span>
+            </a>
+            <a href="#solution" class="sidebar-link">
+                <svg class="link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+                <span>הפתרון</span>
+            </a>
+            <a href="#method" class="sidebar-link">
+                <svg class="link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/>
+                </svg>
+                <span>השיטה</span>
+            </a>
+            <a href="#benefits" class="sidebar-link">
+                <svg class="link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>
+                </svg>
+                <span>יתרונות</span>
+            </a>
+            <a href="#about" class="sidebar-link">
+                <svg class="link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                </svg>
+                <span>אודות</span>
+            </a>
+            <a href="#faq" class="sidebar-link">
+                <svg class="link-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+                <span>שאלות נפוצות</span>
+            </a>
+        </nav>
+        <div class="sidebar-cta">
+            <a href="#contact" class="sidebar-cta-btn">
+                <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                </svg>
+                <span>קבעו שיחה</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Hero Section Mobile -->
+    <section id="home" class="hero-mobile">
+        <div class="hero-content">
+            <!-- <div class="hero-badge">
+                <span class="badge-dot"></span>
+                מנוע מכירות שבנוי לצמיחה
+            </div>
+            <div class="hero-intro">
+                <p class="hero-intro-line">העסק לא תקוע בגלל שאין לו פוטנציאל.</p>
+                <p class="hero-intro-line hero-intro-line-strong">הוא תקוע כי אין לו תהליך מכירה שעובד באמת.</p>
+            </div> -->
+            <div class="hero-brand-block">
+                <!-- <span class="hero-brand-name">DEAL FLOW</span> -->
+                <h1 class="hero-title">DEAL FLOW עוזרת לעסקים לבנות <span class="highlight">מערך מכירות חכם, מדויק ורווחי</span></h1>
+            </div>
+            <div class="hero-story">
+                <p class="hero-description">
+                    כזה שלא עובד על מזל, ניחושים או “לרדוף אחרי לקוחות”, אלא על אסטרטגיה נכונה, הבנה עמוקה של השוק ותהליך שמביא תוצאות.
+                </p>
+                <p class="hero-description">
+                    אנחנו נכנסים לעומק העסק ומזהים בדיוק מה עוצר את הצמיחה: איפה לקוחות נופלים בדרך, למה אחוזי הסגירה נמוכים, איזה קהל באמת שווה כסף, ואיך הופכים יותר פניות ליותר עסקאות.
+                </p>
+                <p class="hero-process-title">משם אנחנו בונים תהליך ברור ומדויק:</p>
+            </div>
+            <div class="hero-points" aria-label="מה אנחנו בונים בתהליך">
+                <div class="hero-point">אפיון לקוח ופרסונה</div>
+                <div class="hero-point">מחקר שוק ומתחרים</div>
+                <div class="hero-point">חידוד הצעה ומסרים</div>
+                <div class="hero-point">בניית תהליך מכירה נכון</div>
+            </div>
+            <div class="hero-closing">
+                <p class="hero-outcome">יותר שליטה. יותר דיוק. יותר מכירות.</p>
+                <p class="hero-signature">DEAL FLOW — הופכים עסקים תקועים למנועי צמיחה.</p>
+            </div>
+            <a href="#contact" class="hero-cta">
+                <span>לקביעת שיחת אסטרטגיה</span>
+                <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- Problem Section Mobile -->
+    <section id="problem" class="problem-mobile">
+        <div class="container-mobile">
+            <div class="section-header-mobile">
+                <span class="badge-mobile badge-red">הבעיה</span>
+                <h2>האתגרים של <span class="highlight-red">ניהול מכירות</span></h2>
+                <p>חברות רבות נתקלות באתגרים שחוסמים צמיחה</p>
+            </div>
+            <div class="problem-cards">
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </div>
+                    <p>לידים נופלים בין הכיסאות</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </div>
+                    <p>אין פולו-אפ עקבי</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </div>
+                    <p>תהליך מכירה לא ברור</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </div>
+                    <p>קושי לסגור עסקאות</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </div>
+                    <p>חוסר שליטה בנתונים</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </div>
+                    <p>עלויות גבוהות של מכירות פנימיות</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section Mobile -->
+    <section id="solution" class="solution-mobile">
+        <div class="container-mobile">
+            <div class="section-header-mobile">
+                <span class="badge-mobile badge-blue">הפתרון</span>
+                <h2>השירותים <span class="highlight">שלנו</span></h2>
+                <p>מחלקת מכירות מלאה במיקור חוץ</p>
+            </div>
+            <div class="solution-cards">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/>
+                        </svg>
+                    </div>
+                    <h3>ניהול דילים</h3>
+                    <p>מעקב שוטף אחר כל הזדמנות ודחיפה לסגירה</p>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                        </svg>
+                    </div>
+                    <h3>אנשי מכירות</h3>
+                    <p>צוות מנוסה שמכיר את המוצר ויודע לסגור</p>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                        </svg>
+                    </div>
+                    <h3>בניית תהליך</h3>
+                    <p>הקמת תהליך מכירה מסודר שעובד</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Method Section Mobile -->
+    <section id="method" class="method-mobile">
+        <div class="container-mobile">
+            <div class="section-header-mobile">
+                <span class="badge-mobile badge-cyan">השיטה שלנו</span>
+                <h2>כך אנחנו הופכים <span class="highlight">בלגן מסחרי</span> למכירה עקבית</h2>
+                <p>תהליך העבודה שלנו נועד לייצר בהירות, משמעת ותוצאות</p>
+            </div>
+            <div class="method-steps-mobile">
+                <div class="method-step-mobile">
+                    <div class="method-timeline-icon">
+                        <div class="method-icon-circle-mobile">
+                            <svg class="method-icon-mobile" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="method-content-card">
+                        <h3>לומדים את העסק</h3>
+                        <p>מבינים את המוצר, הלקוחות, השוק והמצב המסחרי הקיים לפני שנוגעים בתהליך.</p>
+                    </div>
+                </div>
+                <div class="method-step-mobile">
+                    <div class="method-timeline-icon">
+                        <div class="method-icon-circle-mobile">
+                            <svg class="method-icon-mobile" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="method-content-card">
+                        <h3>בונים אסטרטגיה</h3>
+                        <p>מגדירים קהל יעד, יעדים, שלבים ותסריט התקדמות ברור מליד ועד סגירה.</p>
+                    </div>
+                </div>
+                <div class="method-step-mobile">
+                    <div class="method-timeline-icon">
+                        <div class="method-icon-circle-mobile">
+                            <svg class="method-icon-mobile" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M7 8h10M7 12h7m-7 4h6M5 20h14a2 2 0 002-2V8.414a2 2 0 00-.586-1.414l-4.414-4.414A2 2 0 0014.586 2H5a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="method-content-card">
+                        <h3>יוצרים שפת מכירה</h3>
+                        <p>בונים מסרים, שאלות, סקריפטים ופולו-אפים שמעבירים ערך בצורה חדה ועקבית.</p>
+                    </div>
+                </div>
+                <div class="method-step-mobile">
+                    <div class="method-timeline-icon">
+                        <div class="method-icon-circle-mobile">
+                            <svg class="method-icon-mobile" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="method-content-card">
+                        <h3>מנהלים דילים</h3>
+                        <p>כל הזדמנות מקבלת מעקב, תיעוד ומשימה הבאה כדי ששום ליד לא ילך לאיבוד.</p>
+                    </div>
+                </div>
+                <div class="method-step-mobile">
+                    <div class="method-timeline-icon">
+                        <div class="method-icon-circle-mobile">
+                            <svg class="method-icon-mobile" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="method-content-card">
+                        <h3>מוכרים ומשפרים</h3>
+                        <p>מוציאים את השיטה לשטח, משפרים לפי תגובות אמיתיות ומגדילים את הסיכוי לסגור.</p>
+                    </div>
+                </div>
+                <div class="method-step-mobile">
+                    <div class="method-timeline-icon">
+                        <div class="method-icon-circle-mobile">
+                            <svg class="method-icon-mobile" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="method-content-card">
+                        <h3>מודדים ומצמיחים</h3>
+                        <p>קוראים את הנתונים, מזהים צווארי בקבוק ובונים צמיחה יציבה שמחזיקה לאורך זמן.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section Mobile -->
+    <section id="benefits" class="benefits-mobile">
+        <div class="container-mobile">
+            <div class="section-header-mobile">
+                <span class="badge-mobile badge-green">היתרונות</span>
+                <h2>למה לעבוד <span class="highlight">איתנו</span></h2>
+            </div>
+            <div class="benefits-grid-mobile">
+                <div class="benefit-card-mobile">
+                    <div class="benefit-icon-svg">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h3>תוצאות מהירות</h3>
+                    <p>התחלה מיידית ללא תקופת הכשרה ארוכה</p>
+                </div>
+                <div class="benefit-card-mobile">
+                    <div class="benefit-icon-svg">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3>חיסכון בעלויות</h3>
+                    <p>ללא עלויות גיוס והכשרה של צוות</p>
+                </div>
+                <div class="benefit-card-mobile">
+                    <div class="benefit-icon-svg">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                        </svg>
+                    </div>
+                    <h3>שקיפות מלאה</h3>
+                    <p>דוחות ונתונים בזמן אמת</p>
+                </div>
+                <div class="benefit-card-mobile">
+                    <div class="benefit-icon-svg">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                        </svg>
+                    </div>
+                    <h3>גמישות</h3>
+                    <p>התאמה מלאה לצרכים שלכם</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section Mobile -->
+    <section id="about" class="about-mobile">
+        <div class="container-mobile">
+            <div class="section-header-mobile">
+                <span class="badge-mobile badge-violet">מי אנחנו</span>
+                <h2>האנשים מאחורי <span class="highlight">Deal Flow</span></h2>
+            </div>
+            <div class="about-content-mobile">
+                <p class="about-intro">
+                    אנחנו צוות של אנשי מכירות ותיקים שהבינו שחברות זקוקות לפתרון מכירות מקצועי וגמיש. הקמנו את Deal Flow כדי לתת לחברות גישה למחלקת מכירות מלאה ללא המורכבות והעלויות של בניית צוות פנימי.
+                </p>
+                <div class="values-mobile">
+                    <div class="value-item">
+                        <div class="value-icon-svg">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <span>מקצועיות</span>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-icon-svg">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <span>שקיפות</span>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-icon-svg">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <span>מחויבות לתוצאות</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section Mobile -->
+    <section id="faq" class="faq-mobile">
+        <div class="container-mobile">
+            <div class="section-header-mobile">
+                <span class="badge-mobile badge-orange">שאלות נפוצות</span>
+                <h2>יש לכם <span class="highlight">שאלות?</span></h2>
+            </div>
+            <div class="faq-accordion-mobile">
+                <div class="faq-item-mobile">
+                    <button class="faq-question-mobile">
+                        <span>כמה זמן לוקח להתחיל?</span>
+                        <svg class="faq-arrow" width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer-mobile">
+                        <p>תהליך האינטגרציה לוקח בין שבועיים לחודש, תלוי במורכבות המוצר. אנחנו מתחילים בלמידת המוצר, בניית שפה מכירתית והקמת תהליכים, ואז עוברים לעבודה פעילה עם לידים.</p>
+                    </div>
+                </div>
+                <div class="faq-item-mobile">
+                    <button class="faq-question-mobile">
+                        <span>איך אתם מתומחרים?</span>
+                        <svg class="faq-arrow" width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer-mobile">
+                        <p>אנחנו עובדים במודל היברידי: תשלום חודשי קבוע + בונוסים על סגירות. זה מבטיח שאנחנו ממוקדים בתוצאות ויוצרים שיתוף אינטרסים מלא.</p>
+                    </div>
+                </div>
+                <div class="faq-item-mobile">
+                    <button class="faq-question-mobile">
+                        <span>האם אתם עובדים עם כל סוג של חברה?</span>
+                        <svg class="faq-arrow" width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer-mobile">
+                        <p>אנחנו מתמחים בעבודה עם חברות B2B שמוכרות מוצרים או שירותים מורכבים. אנחנו מתאימים במיוחד לחברות שרוצות לצמוח אבל לא רוצות להשקיע במחלקת מכירות פנימית.</p>
+                    </div>
+                </div>
+                <div class="faq-item-mobile">
+                    <button class="faq-question-mobile">
+                        <span>איך אני יודע שאתם מתאימים לי?</span>
+                        <svg class="faq-arrow" width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer-mobile">
+                        <p>הדרך הטובה ביותר היא לקבוע שיחה. נבין את הצרכים שלכם, נסביר איך אנחנו עובדים ונחליט ביחד אם יש התאמה. השיחה ללא התחייבות.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section Mobile -->
+    <section id="contact" class="contact-mobile">
+        <div class="container-mobile">
+            <div class="section-header-mobile">
+                <span class="badge-mobile badge-blue">צור קשר</span>
+                <h2>בואו <span class="highlight">נדבר</span></h2>
+                <p>מלאו את הפרטים ונחזור אליכם בהקדם</p>
+            </div>
+            <form id="contact-form-mobile" class="contact-form-mobile">
+                <div class="form-group-mobile">
+                    <label for="name">שם מלא</label>
+                    <input type="text" id="name" name="name" required placeholder="איך קוראים לך?">
+                </div>
+                <div class="form-group-mobile">
+                    <label for="company">שם החברה</label>
+                    <input type="text" id="company" name="company" required placeholder="באיזו חברה אתה עובד?">
+                </div>
+                <div class="form-group-mobile">
+                    <label for="phone">טלפון</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="050-1234567">
+                </div>
+                <div class="form-group-mobile">
+                    <label for="email">אימייל</label>
+                    <input type="email" id="email" name="email" required placeholder="name@company.com">
+                </div>
+                <div class="form-group-mobile">
+                    <label for="message">מה תרצו לספר לנו?</label>
+                    <textarea id="message" name="message" rows="4" placeholder="ספרו לנו קצת על הצרכים שלכם..."></textarea>
+                </div>
+                <button type="submit" class="submit-btn-mobile">
+                    <span>שלח הודעה</span>
+                    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                    </svg>
+                </button>
+            </form>
+            <div id="success-message-mobile" class="success-message-mobile hidden">
+                <div class="success-icon-mobile">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/>
+                    </svg>
+                </div>
+                <h3>תודה שפנית!</h3>
+                <p>נחזור אליך בהקדם האפשרי</p>
+            </div>
+            <div class="contact-info-mobile">
+                <a href="tel:+972501234567" class="contact-link-mobile">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                    </svg>
+                    <span>050-240-0323</span>
+                </a>
+                <a href="mailto:info@dealflow.co.il" class="contact-link-mobile">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                    </svg>
+                    <span>info@dealflow.co.il</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Mobile -->
+    <footer class="footer-mobile">
+        <div class="container-mobile">
+            <div class="footer-brand-mobile">
+                <div class="logo">
+                    <svg class="logo-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
+                    </svg>
+                </div>
+                <span>Deal Flow</span>
+            </div>
+            <p class="footer-tagline">מנוע מכירות חיצוני שמסדר, מנהל וסוגר עסקאות</p>
+            <div class="footer-links-mobile">
+                <a href="#home">בית</a>
+                <a href="#problem">הבעיה</a>
+                <a href="#solution">הפתרון</a>
+                <a href="#method">השיטה</a>
+                <a href="#about">אודות</a>
+                <a href="#contact">צור קשר</a>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2024 Deal Flow. כל הזכויות שמורות.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/972501234567" class="whatsapp-float-mobile" target="_blank" rel="noopener" aria-label="צור קשר בוואטסאפ">
+        <svg width="32" height="32" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
+
+    <script src="mobile-script.js"></script>
+</body>
+</html>

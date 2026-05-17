@@ -1,0 +1,468 @@
+/* ===========================
+   Premium Icon Wrappers & Animations
+   =========================== */
+
+/* Solution Icons */
+.sol-icon-wrapper {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, var(--electric-blue), var(--light-blue));
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 8px 24px rgba(37, 99, 235, 0.25);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.sol-icon-wrapper::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0));
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.sol-icon-wrapper::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at center, rgba(255, 255, 255, 0.4), transparent 70%);
+    opacity: 0;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 0; transform: scale(0.8); }
+    50% { opacity: 0.3; transform: scale(1.1); }
+}
+
+.solution-card:hover .sol-icon-wrapper::before {
+    opacity: 1;
+}
+
+.solution-card:hover .sol-icon-wrapper {
+    transform: translateY(-8px) scale(1.08) rotate(5deg);
+    box-shadow: 0 16px 40px rgba(37, 99, 235, 0.4);
+}
+
+.sol-icon {
+    width: 42px;
+    height: 42px;
+    color: white;
+    position: relative;
+    z-index: 1;
+    stroke-width: 2.5;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+    transition: transform 0.3s ease;
+}
+
+.solution-card:hover .sol-icon {
+    transform: scale(1.1);
+}
+
+/* Service Icons with Multiple Color Variants */
+.srv-icon-wrapper {
+    width: 70px;
+    height: 70px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.25rem;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+    transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.srv-icon-wrapper::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.2), transparent);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.service-card:hover .srv-icon-wrapper::before {
+    opacity: 1;
+}
+
+.service-card:hover .srv-icon-wrapper {
+    transform: translateY(-6px) scale(1.1);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
+}
+
+.srv-icon {
+    width: 34px;
+    height: 34px;
+    color: white;
+    stroke-width: 2.5;
+    position: relative;
+    z-index: 1;
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover .srv-icon {
+    transform: rotate(10deg) scale(1.15);
+}
+
+/* Color Variants for Service Icons */
+.srv-icon-wrapper.blue {
+    background: linear-gradient(135deg, #2563eb, #3b82f6);
+}
+
+.srv-icon-wrapper.purple {
+    background: linear-gradient(135deg, #8b5cf6, #a78bfa);
+}
+
+.srv-icon-wrapper.green {
+    background: linear-gradient(135deg, #10b981, #34d399);
+}
+
+.srv-icon-wrapper.orange {
+    background: linear-gradient(135deg, #f97316, #fb923c);
+}
+
+.srv-icon-wrapper.cyan {
+    background: linear-gradient(135deg, #06b6d4, #22d3ee);
+}
+
+.srv-icon-wrapper.indigo {
+    background: linear-gradient(135deg, #6366f1, #818cf8);
+}
+
+.srv-icon-wrapper.pink {
+    background: linear-gradient(135deg, #ec4899, #f472b6);
+}
+
+.srv-icon-wrapper.teal {
+    background: linear-gradient(135deg, #14b8a6, #2dd4bf);
+}
+
+/* Benefit Icons */
+.benefit-icon-wrapper {
+    width: 75px;
+    height: 75px;
+    background: linear-gradient(135deg, var(--electric-blue), var(--purple));
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    box-shadow: 0 8px 24px rgba(139, 92, 246, 0.25);
+    transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    position: relative;
+    overflow: hidden;
+}
+
+.benefit-icon-wrapper::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.4), transparent);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.benefit-card:hover .benefit-icon-wrapper {
+    transform: translateY(-10px) scale(1.15);
+    box-shadow: 0 16px 40px rgba(139, 92, 246, 0.4);
+    animation: bounce 0.6s ease;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(-10px) scale(1.15); }
+    50% { transform: translateY(-15px) scale(1.2); }
+}
+
+.benefit-card:hover .benefit-icon-wrapper::before {
+    opacity: 1;
+}
+
+.benefit-icon {
+    width: 38px;
+    height: 38px;
+    color: white;
+    stroke-width: 2.5;
+    filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.15));
+    transition: all 0.3s ease;
+}
+
+.benefit-card:hover .benefit-icon {
+    transform: scale(1.2);
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2));
+}
+
+/* Contact Info Icons */
+.contact-icon-wrapper {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, var(--electric-blue), var(--light-blue));
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 16px rgba(37, 99, 235, 0.2);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    flex-shrink: 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.contact-icon-wrapper::after {
+    content: '';
+    position: absolute;
+    inset: -50%;
+    background: conic-gradient(from 0deg, transparent, rgba(255, 255, 255, 0.3), transparent 30%);
+    animation: rotate 3s linear infinite;
+    opacity: 0;
+}
+
+@keyframes rotate {
+    100% { transform: rotate(360deg); }
+}
+
+.info-item:hover .contact-icon-wrapper {
+    transform: translateY(-4px) scale(1.08);
+    box-shadow: 0 8px 24px rgba(37, 99, 235, 0.35);
+}
+
+.info-item:hover .contact-icon-wrapper::after {
+    opacity: 1;
+}
+
+.contact-icon {
+    width: 24px;
+    height: 24px;
+    color: white;
+    stroke-width: 2.5;
+    position: relative;
+    z-index: 1;
+    transition: transform 0.3s ease;
+}
+
+.info-item:hover .contact-icon {
+    transform: scale(1.15);
+}
+
+/* Animated Glow Effect for Icons */
+@keyframes glow {
+    0%, 100% {
+        filter: drop-shadow(0 0 5px rgba(37, 99, 235, 0.5));
+    }
+    50% {
+        filter: drop-shadow(0 0 15px rgba(37, 99, 235, 0.8));
+    }
+}
+
+.sol-icon-wrapper:hover,
+.srv-icon-wrapper:hover,
+.benefit-icon-wrapper:hover,
+.contact-icon-wrapper:hover {
+    animation: glow 2s ease-in-out infinite;
+}
+
+/* Sparkle Effect for Premium Touch */
+@keyframes sparkle {
+    0%, 100% {
+        opacity: 0;
+        transform: translate(0, 0) scale(0);
+    }
+    50% {
+        opacity: 1;
+        transform: translate(10px, -10px) scale(1);
+    }
+}
+
+.solution-card:hover .sol-icon-wrapper::after,
+.service-card:hover .srv-icon-wrapper::after {
+    content: '✨';
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    font-size: 16px;
+    animation: sparkle 1.5s ease-in-out;
+    pointer-events: none;
+}
+
+/* Ripple Effect on Hover */
+@keyframes ripple {
+    0% {
+        transform: scale(0.8);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(2);
+        opacity: 0;
+    }
+}
+
+.benefit-icon-wrapper::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: 2px solid white;
+    opacity: 0;
+}
+
+.benefit-card:hover .benefit-icon-wrapper::after {
+    animation: ripple 0.8s ease-out;
+}
+
+/* 3D Effect for Service Cards */
+.service-card:hover .srv-icon-wrapper {
+    box-shadow:
+        0 12px 32px rgba(0, 0, 0, 0.18),
+        inset 0 -4px 8px rgba(0, 0, 0, 0.1);
+    transform: translateY(-6px) scale(1.1) perspective(500px) rotateX(5deg);
+}
+
+/* Icon Entrance Animations */
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.sol-icon-wrapper,
+.srv-icon-wrapper,
+.benefit-icon-wrapper {
+    animation: fadeInScale 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) backwards;
+}
+
+.solution-card:nth-child(1) .sol-icon-wrapper { animation-delay: 0.1s; }
+.solution-card:nth-child(2) .sol-icon-wrapper { animation-delay: 0.2s; }
+.solution-card:nth-child(3) .sol-icon-wrapper { animation-delay: 0.3s; }
+
+.service-card:nth-child(1) .srv-icon-wrapper { animation-delay: 0.1s; }
+.service-card:nth-child(2) .srv-icon-wrapper { animation-delay: 0.15s; }
+.service-card:nth-child(3) .srv-icon-wrapper { animation-delay: 0.2s; }
+.service-card:nth-child(4) .srv-icon-wrapper { animation-delay: 0.25s; }
+.service-card:nth-child(5) .srv-icon-wrapper { animation-delay: 0.3s; }
+.service-card:nth-child(6) .srv-icon-wrapper { animation-delay: 0.35s; }
+.service-card:nth-child(7) .srv-icon-wrapper { animation-delay: 0.4s; }
+.service-card:nth-child(8) .srv-icon-wrapper { animation-delay: 0.45s; }
+
+.benefit-card:nth-child(1) .benefit-icon-wrapper { animation-delay: 0.1s; }
+.benefit-card:nth-child(2) .benefit-icon-wrapper { animation-delay: 0.15s; }
+.benefit-card:nth-child(3) .benefit-icon-wrapper { animation-delay: 0.2s; }
+.benefit-card:nth-child(4) .benefit-icon-wrapper { animation-delay: 0.25s; }
+.benefit-card:nth-child(5) .benefit-icon-wrapper { animation-delay: 0.3s; }
+.benefit-card:nth-child(6) .benefit-icon-wrapper { animation-delay: 0.35s; }
+.benefit-card:nth-child(7) .benefit-icon-wrapper { animation-delay: 0.4s; }
+.benefit-card:nth-child(8) .benefit-icon-wrapper { animation-delay: 0.45s; }
+.benefit-card:nth-child(9) .benefit-icon-wrapper { animation-delay: 0.5s; }
+
+/* Gradient Border Animation */
+@keyframes borderGradient {
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+.sol-icon-wrapper,
+.srv-icon-wrapper,
+.benefit-icon-wrapper {
+    background-size: 200% 200%;
+    animation: borderGradient 3s ease infinite;
+}
+
+/* Floating Animation for Icons */
+@keyframes floatIcon {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+.sol-icon-wrapper,
+.srv-icon-wrapper,
+.benefit-icon-wrapper {
+    animation: floatIcon 3s ease-in-out infinite;
+}
+
+.solution-card:nth-child(1) .sol-icon-wrapper { animation-delay: 0s; }
+.solution-card:nth-child(2) .sol-icon-wrapper { animation-delay: 0.3s; }
+.solution-card:nth-child(3) .sol-icon-wrapper { animation-delay: 0.6s; }
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .sol-icon-wrapper {
+        width: 70px;
+        height: 70px;
+    }
+
+    .sol-icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .srv-icon-wrapper {
+        width: 60px;
+        height: 60px;
+    }
+
+    .srv-icon {
+        width: 30px;
+        height: 30px;
+    }
+
+    .benefit-icon-wrapper {
+        width: 65px;
+        height: 65px;
+    }
+
+    .benefit-icon {
+        width: 32px;
+        height: 32px;
+    }
+
+    .contact-icon-wrapper {
+        width: 45px;
+        height: 45px;
+    }
+
+    .contact-icon {
+        width: 22px;
+        height: 22px;
+    }
+}
+
+/* Performance Optimization - Reduce animations on reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .sol-icon-wrapper,
+    .srv-icon-wrapper,
+    .benefit-icon-wrapper,
+    .contact-icon-wrapper {
+        animation: none !important;
+    }
+
+    .sol-icon-wrapper::after,
+    .srv-icon-wrapper::after,
+    .benefit-icon-wrapper::after,
+    .contact-icon-wrapper::after {
+        animation: none !important;
+    }
+}
